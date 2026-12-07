@@ -266,7 +266,7 @@ export function PortfolioSection() {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-[220px_1fr] gap-6 md:gap-10 py-8 items-center">
+          {/* <div className="grid md:grid-cols-[220px_1fr] gap-6 md:gap-10 py-8 items-center">
             <div className="h-16 flex items-center">
               <img
                 style={{
@@ -291,7 +291,7 @@ export function PortfolioSection() {
                 Vietnam, pioneering Luxury Medical & Longevity Tourism.
               </p>
             </div>
-          </div>
+          </div> */}
 
           <div className="grid md:grid-cols-[220px_1fr] gap-6 md:gap-10 py-8 items-center">
             <div className="h-16 flex items-center">
